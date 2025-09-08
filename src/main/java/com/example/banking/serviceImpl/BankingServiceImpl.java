@@ -19,7 +19,7 @@ public class BankingServiceImpl implements BankingService {
 
     @Override
     public boolean verify(BankingVerifyRequest request) {
-    	System.out.println("✅ Received Account Number: " + request.getAccountNumber());
+    	System.out.println(" Received Account Number: " + request.getAccountNumber());
         return accountRepository.findByAccountNumber(request.getAccountNumber())
                 .filter(acc -> acc.getBalance() >= request.getAmount())
                 .isPresent();

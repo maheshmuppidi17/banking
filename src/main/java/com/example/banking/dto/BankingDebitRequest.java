@@ -3,7 +3,7 @@ package com.example.banking.dto;
 public class BankingDebitRequest {
 
 	private String accountNumber;
-    private String toAccount;    // Merchant account (or any receiver)
+    private String toAccount;    
     private double amount;
     private String purchaseRef;
 	public String getAccountNumber() {

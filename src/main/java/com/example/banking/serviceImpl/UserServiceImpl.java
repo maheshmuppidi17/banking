@@ -3,8 +3,6 @@ package com.example.banking.serviceImpl;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.example.banking.client.EmployeeClient;
-import com.example.banking.dto.EmployeeDTO;
 import com.example.banking.dto.UserRegistrationDTO;
 import com.example.banking.model.Account;
 import com.example.banking.model.UserInfo;

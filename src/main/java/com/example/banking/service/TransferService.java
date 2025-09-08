@@ -2,12 +2,12 @@ package com.example.banking.service;
 
 import com.example.banking.dto.AddMoneyDTO;
 import com.example.banking.dto.FundTransferDTO;
+import com.example.banking.model.TransactionHistory;
 
 public interface TransferService {
-	
-    String transact(FundTransferDTO dto);
+    
+    TransactionHistory transact(FundTransferDTO dto);  
 
-	String addMoney(AddMoneyDTO acc);
-
+    String addMoney(AddMoneyDTO acc);
 
 }

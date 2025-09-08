@@ -27,27 +27,19 @@ public class TransactionController {
     @Autowired
     private AccountRepository accountRepo;
 
-    /**
-     * Add money to an account
-     */
+
     @PostMapping("/addMoney")
     public ResponseEntity<String> addMoney(@RequestBody AddMoneyDTO acc) {
         String message = transferService.addMoney(acc);
         return ResponseEntity.ok(message);
     }
 
-    /**
-     * Transfer money from one account to another
-     */
     @PostMapping("/transact")
-    public ResponseEntity<String> transact(@RequestBody FundTransferDTO dto) {
-        String message = transferService.transact(dto);
+    public ResponseEntity<TransactionHistory> transact(@RequestBody FundTransferDTO dto) {
+        TransactionHistory message = transferService.transact(dto);
         return ResponseEntity.ok(message);
     }
 
-    /**
-     * Get account statement for a specific month & year
-     */
     @GetMapping("/statement")
     public ResponseEntity<List<TransactionHistory>> getStatement(
             @RequestParam String account,
